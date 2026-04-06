@@ -2,6 +2,7 @@ const ZONAS = [
   { flag: "🇯🇵", zona: "Asia/Tokyo" },
   { flag: "🇪🇸", zona: "Europe/Madrid" },
   { flag: "🇦🇷", zona: "America/Argentina/Buenos_Aires" },
+  { flag: "🇨🇱", zona: "America/Santiago" },  
   { flag: "🇺🇾", zona: "America/Montevideo" },
   { flag: "🇻🇪", zona: "America/Caracas" },
   { flag: "🇨🇴", zona: "America/Bogota" },
